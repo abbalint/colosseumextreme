@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<mapinfo
+    displayName="Colosseum Extreme"
+    imagepath="ui\random_map\scenario"
+    detailsText="Enter the Colosseum and fight for glory! Command your army, defeat enemy units, earn gold, and unlock powerful upgrades and unique abilities. Visit the Market to improve your warriors and develop your own strategy. Master critical strikes, evasion, devastating attacks, and powerful auras. Adapt, evolve, and dominate the arena!\n\n Only the strongest will survive."
+    cannotReplace=""
+>
+</mapinfo>
